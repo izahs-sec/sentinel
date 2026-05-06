@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel - Password Security Suite",
+  "description": "A comprehensive password analysis tool featuring zxcvbn scoring, HIBP breach detection, and NIST compliance checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Security Analysis", "Real-time Scoring"]
+}
